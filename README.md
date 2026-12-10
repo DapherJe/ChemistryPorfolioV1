@@ -1,2 +1,2 @@
-# ChemistryPorfolioV1
+# ChemistryPorfolio
 Version 1.2
